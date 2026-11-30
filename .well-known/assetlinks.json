@@ -1,0 +1,51 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.shipit.applinksverification.broken",
+      "sha256_cert_fingerprints": [
+        "14:6D:E9:83:C5:73:06:50:D8:EE:B9:95:2F:34:FC:64:16:A0:83:42:E6:1D:BE:A8:8A:04:96:B2:3F:CF:44:E5"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.shipit.applinksverification.fixed",
+      "sha256_cert_fingerprints": [
+        "3C:90:EB:97:B4:81:FD:5F:1B:DC:51:BE:DE:B8:E1:A9:0B:60:C1:09:8B:B0:2C:FD:1A:BD:C5:BF:1D:F8:B6:25"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.shipit.passkeysassetlinks.broken",
+      "sha256_cert_fingerprints": [
+        "3C:90:EB:97:B4:81:FD:5F:1B:DC:51:BE:DE:B8:E1:A9:0B:60:C1:09:8B:B0:2C:FD:1A:BD:C5:BF:1D:F8:B6:25"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.shipit.passkeysassetlinks.fixed",
+      "sha256_cert_fingerprints": [
+        "3C:90:EB:97:B4:81:FD:5F:1B:DC:51:BE:DE:B8:E1:A9:0B:60:C1:09:8B:B0:2C:FD:1A:BD:C5:BF:1D:F8:B6:25"
+      ]
+    }
+  }
+]
